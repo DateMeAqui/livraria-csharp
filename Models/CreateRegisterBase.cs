@@ -2,9 +2,9 @@
 {
     public class CreateRegisterBase
     {
-        private Guid Id { get; set; } = Guid.NewGuid();
-        internal DateTime CreatedAt { get; set; }
-        internal DateTime UpdatedAt { get; set; }
-        internal DateTime DeletedAt { get; set; }
+        public Guid Id { get; set; } = Guid.NewGuid();
+        public DateTime CreatedAt { get; set; }
+        public DateTime UpdatedAt { get; set; }
+        public DateTime? DeletedAt { get; set; }
     }
 }
